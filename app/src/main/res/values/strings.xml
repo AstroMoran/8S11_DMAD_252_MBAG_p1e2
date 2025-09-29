@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">8S11_DMAD_252_MBAG_p1e2</string>
+
+    <string name="p1titulo1">Agenda en Android</string>
+    <string name="lnombre">Ingresa tu Nombre</string>
+    <string name="hnombre">Colocar tu Nombre</string>
+
+    <string name="ledad">Ingresa tu Edad</string>
+    <string name="hedad">Colocar tu Edad</string>
+
+    <string name="lcorreo">Ingresa tu Correo</string>
+    <string name="hcorreo">Colocar tu Correo</string>
+
+    <string name="p1btn1nuevo">Nuevo</string>
+    <string name="p1btn2editar">Edita</string>
+    <string name="p1btn3eliminar">Elimina</string>
+    <string name="p1btn4grabar">Grabar</string>
+
+
+
+</resources>
